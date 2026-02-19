@@ -32,7 +32,7 @@ class SetupActivity : AppCompatActivity() {
     private fun setupUI() {
         binding.apply {
             // Mostrar ID do dispositivo para debug
-            val deviceId = getDeviceId()
+            val deviceId = getAndroidDeviceId()
             tvDeviceId.text = "ID: ${deviceId.take(8)}..."
             
             btnConnect.setOnClickListener {
@@ -73,7 +73,7 @@ class SetupActivity : AppCompatActivity() {
                 // Registrar dispositivo
                 val request = RegisterDeviceRequest(
                     childId = childId,
-                    deviceId = getDeviceId(),
+                    deviceId = getAndroidDeviceId(),
                     deviceName = getDeviceName(),
                     deviceModel = Build.MODEL,
                     androidVersion = Build.VERSION.RELEASE,
@@ -113,7 +113,7 @@ class SetupActivity : AppCompatActivity() {
         Toast.makeText(this, message, Toast.LENGTH_LONG).show()
     }
     
-    private fun getDeviceId(): String {
+    private fun getAndroidDeviceId(): String {
         return android.provider.Settings.Secure.getString(
             contentResolver,
             android.provider.Settings.Secure.ANDROID_ID

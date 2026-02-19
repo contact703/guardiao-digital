@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.guardiao.filho.app-mergeDebugResources-43:/layout/activity_setup.xml",
+        "source": "com.guardiao.filho.app-main-46:/layout/activity_setup.xml"
+    },
+    {
+        "merged": "com.guardiao.filho.app-mergeDebugResources-43:/layout/activity_main.xml",
+        "source": "com.guardiao.filho.app-main-46:/layout/activity_main.xml"
+    }
+]

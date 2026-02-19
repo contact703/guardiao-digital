@@ -1,0 +1,27 @@
+R_DEF: Internal format may change without notice
+local
+color colorAccent
+color colorPrimary
+color colorPrimaryDark
+color ic_launcher_background
+color white
+drawable ic_launcher_foreground
+drawable ic_link
+drawable ic_shield
+id btnConnect
+id btnLocationPermission
+id btnNotificationPermission
+id btnRegister
+id btnUsagePermission
+id etCode
+id statusLocation
+id statusNotification
+id statusRegistration
+id statusUsage
+id tvDeviceId
+layout activity_main
+layout activity_setup
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Theme.Guardiao

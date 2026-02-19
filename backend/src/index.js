@@ -10,6 +10,8 @@ const deviceRoutes = require('./routes/device');
 const alertRoutes = require('./routes/alerts');
 const reportRoutes = require('./routes/reports');
 const notificationRoutes = require('./routes/notifications');
+const locationRoutes = require('./routes/location');
+const screentimeRoutes = require('./routes/screentime');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -48,6 +50,8 @@ app.use('/api/device', deviceRoutes);
 app.use('/api/alerts', alertRoutes);
 app.use('/api/reports', reportRoutes);
 app.use('/api/notifications', notificationRoutes);
+app.use('/api/location', locationRoutes);
+app.use('/api/screentime', screentimeRoutes);
 
 // Error handling middleware
 app.use((err, req, res, next) => {

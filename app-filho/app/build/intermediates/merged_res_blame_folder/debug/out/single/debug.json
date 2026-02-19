@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "/Volumes/TITA_039/MAC_MINI_03/.gradle/daemon/8.4/com.guardiao.filho.app-merged_res-44:/drawable_ic_shield.xml.flat",
+        "source": "/Volumes/TITA_039/MAC_MINI_03/.gradle/daemon/8.4/com.guardiao.filho.app-main-46:/drawable/ic_shield.xml"
+    },
+    {
+        "merged": "com.guardiao.filho.app-merged_res-44:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.guardiao.filho.app-main-46:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/Volumes/TITA_039/MAC_MINI_03/.gradle/daemon/8.4/com.guardiao.filho.app-merged_res-44:/layout_activity_main.xml.flat",
+        "source": "/Volumes/TITA_039/MAC_MINI_03/.gradle/daemon/8.4/com.guardiao.filho.app-main-46:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Volumes/TITA_039/MAC_MINI_03/.gradle/daemon/8.4/com.guardiao.filho.app-merged_res-44:/drawable_ic_link.xml.flat",
+        "source": "/Volumes/TITA_039/MAC_MINI_03/.gradle/daemon/8.4/com.guardiao.filho.app-main-46:/drawable/ic_link.xml"
+    },
+    {
+        "merged": "com.guardiao.filho.app-merged_res-44:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.guardiao.filho.app-main-46:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.guardiao.filho.app-merged_res-44:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.guardiao.filho.app-main-46:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Volumes/TITA_039/MAC_MINI_03/.gradle/daemon/8.4/com.guardiao.filho.app-merged_res-44:/layout_activity_setup.xml.flat",
+        "source": "/Volumes/TITA_039/MAC_MINI_03/.gradle/daemon/8.4/com.guardiao.filho.app-main-46:/layout/activity_setup.xml"
+    }
+]

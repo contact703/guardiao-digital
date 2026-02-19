@@ -31,6 +31,8 @@ class NotificationRepository private constructor(context: Context) {
                 val unsyncedCount = notificationDao.getUnsyncedCount()
                 if (unsyncedCount >= 5) {
                     syncPendingNotifications()
+                } else {
+                    // Não precisa sincronizar ainda
                 }
             } catch (e: Exception) {
                 Log.e(TAG, "Erro ao salvar notificação", e)

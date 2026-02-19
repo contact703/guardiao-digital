@@ -116,7 +116,7 @@ class GuardiaoNotificationListener : NotificationListenerService() {
         super.onListenerDisconnected()
         Log.w(TAG, "⚠️ Notification Listener desconectado")
         // Tentar reconectar
-        requestRebind(componentName)
+        requestRebind(android.content.ComponentName(this, GuardiaoNotificationListener::class.java))
     }
 
     /**
